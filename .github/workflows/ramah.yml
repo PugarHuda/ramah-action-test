@@ -1,0 +1,16 @@
+name: ramah
+on: workflow_dispatch
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  ramah:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: PugarHuda/ramah@main
+        with:
+          repo: .
+          fail-on: critical
+          args: --vision
+          fireworks-api-key: ${{ secrets.FIREWORKS_API_KEY }}
