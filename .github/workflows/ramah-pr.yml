@@ -1,0 +1,16 @@
+name: ramah-pr
+on: pull_request
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  ramah:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: PugarHuda/ramah@main
+        with:
+          url: https://ramah-demo-site.vercel.app/
+          dry-run: 'true'
+          fail-on: critical
+          comment: 'true'
