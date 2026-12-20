@@ -3,6 +3,8 @@ on: workflow_dispatch
 permissions:
   contents: write
   pull-requests: write
+  statuses: write
+  issues: write
 jobs:
   ramah:
     runs-on: ubuntu-latest
@@ -13,4 +15,6 @@ jobs:
           repo: .
           fail-on: critical
           args: --vision
+          issue: 'true'
+          history-branch: ramah-history
           fireworks-api-key: ${{ secrets.FIREWORKS_API_KEY }}
