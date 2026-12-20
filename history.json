@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2026-12-19",
+    "target": "/home/runner/work/ramah-action-test/ramah-action-test",
+    "before": 13,
+    "after": 0,
+    "calls": 11
+  },
+  {
+    "date": "2026-12-20",
+    "target": "/home/runner/work/ramah-action-test/ramah-action-test/auto",
+    "before": 2,
+    "after": 0,
+    "calls": 2
+  },
+  {
+    "date": "2026-12-20",
+    "target": "/home/runner/work/ramah-action-test/ramah-action-test",
+    "before": 13,
+    "after": 0,
+    "calls": 11
+  }
+]
